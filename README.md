@@ -1,4 +1,4 @@
-# Olist Delivery BI
+# E-commerce Delivery Analytics (Olist)
 
 **Business question:** How much do late deliveries hurt customer review scores, and which sellers and regions drive the problem?
 
